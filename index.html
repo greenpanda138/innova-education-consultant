@@ -2,333 +2,251 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Innova Education Consultant — Study Abroad, Reimagined</title>
-<meta name="description" content="Innova Education Consultant (SMC-Pvt) Ltd — Pakistan's trusted study abroad consultancy. UK, Cyprus, USA, Canada, Australia, South Korea, China & Europe. Free consultation, scholarships and complete visa support.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Innova — Explore Your Future Journey</title>
+<meta name="description" content="Innova Education Consultant. Explore study destinations — UK, Cyprus, USA, Canada, Australia, South Korea, China & Europe. Free consultation, scholarships and complete visa support.">
 <link rel="icon" type="image/webp" href="assets/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#070714;
-    --bg2:#0d0d24;
-    --card:rgba(255,255,255,.045);
-    --stroke:rgba(255,255,255,.09);
-    --txt:#f2f1fa;
-    --muted:#a5a3c2;
-    --violet:#7c4dff;
-    --pink:#f43f8e;
-    --orange:#ff8a3d;
-    --teal:#00c9b7;
-    --grad:linear-gradient(92deg,#7c4dff,#f43f8e 55%,#ff8a3d);
+    --green:#173d2c;
+    --green-deep:#0f2c1f;
+    --green-soft:#e8f1ec;
+    --mint:#7fb69a;
+    --bg:#f4f6f3;
+    --card:#ffffff;
+    --ink:#14231b;
+    --muted:#75857c;
+    --gold:#e9b44c;
+    --radius:26px;
+    --shadow:0 18px 40px rgba(15,44,31,.14);
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
-  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
-  h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.14;letter-spacing:-.5px}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
-  button{font-family:inherit}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 18px}
-  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  section{padding:64px 0;position:relative}
-  .tag{display:inline-block;background:rgba(124,77,255,.16);border:1px solid rgba(124,77,255,.4);color:#c9b3ff;font-weight:800;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:14px}
-  .sec-head h2{font-size:30px;font-weight:800;margin-bottom:10px}
-  .sec-head p{color:var(--muted);font-size:15.5px;max-width:600px}
-  .sec-head{margin-bottom:30px}
+  button{font-family:inherit;cursor:pointer}
+  .app{max-width:1180px;margin:0 auto;padding:0 16px}
 
-  /* progress bar */
-  #progress{position:fixed;top:0;left:0;height:3px;background:var(--grad);width:0;z-index:200}
+  /* ---------- splash hero ---------- */
+  .splash{position:relative;height:100svh;min-height:560px;border-radius:0 0 34px 34px;overflow:hidden;margin:0 -16px}
+  .splash img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slowZoom 18s ease-in-out infinite alternate}
+  @keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+  .splash::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,20,.18) 0%,rgba(10,30,20,.06) 38%,rgba(10,30,20,.55) 100%)}
+  .splash-top{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+  .splash-top .brand{display:flex;align-items:center;gap:9px;color:#fff;font-weight:800;font-size:17px;letter-spacing:.3px}
+  .splash-top .brand img{height:36px;width:auto;border-radius:9px;background:#fff;padding:2px}
+  .splash-top .call{background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:13px;padding:9px 14px;border-radius:999px}
+  .splash-mid{position:absolute;z-index:3;left:0;right:0;top:24%;text-align:center;padding:0 26px;color:#fff}
+  .splash-mid h1{font-size:37px;font-weight:800;line-height:1.18;letter-spacing:-.5px;text-shadow:0 4px 26px rgba(0,0,0,.35)}
+  .splash-mid p{margin-top:10px;font-size:15.5px;font-weight:500;color:rgba(255,255,255,.92)}
+  .splash-go{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:34px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff}
+  .splash-go .chev{font-size:19px;animation:bob 1.7s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .go-btn{width:66px;height:66px;border-radius:50%;background:#fff;color:var(--green-deep);border:0;font-weight:800;font-size:17px;box-shadow:0 16px 34px rgba(0,0,0,.35);transition:transform .15s}
+  .go-btn:active{transform:scale(.93)}
+  .splash-go small{font-size:12px;font-weight:600;opacity:.85}
 
-  /* header */
-  header{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .3s,box-shadow .3s}
-  header.scrolled{background:rgba(7,7,20,.86);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:13px;padding-bottom:13px}
-  .brand{display:flex;align-items:center;gap:10px}
-  .brand img{height:40px;width:auto;border-radius:9px;background:#fff;padding:2px}
-  .brand .bn{font-family:'Sora',sans-serif;font-weight:800;font-size:18px;line-height:1;white-space:nowrap}
-  .brand .bs{font-size:9.5px;font-weight:700;color:var(--pink);letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}
-  nav{display:none}
-  .call-chip{background:var(--grad);color:#fff;font-weight:800;font-size:13px;padding:10px 15px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(244,63,142,.35)}
-  .burger{background:rgba(255,255,255,.07);border:1px solid var(--stroke);color:#fff;width:42px;height:42px;border-radius:12px;font-size:19px;cursor:pointer}
-  /* drawer */
-  #drawer{position:fixed;inset:0;z-index:150;pointer-events:none}
-  #drawer .scrim{position:absolute;inset:0;background:rgba(3,3,10,.6);opacity:0;transition:.3s}
-  #drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(320px,84vw);background:#10102a;border-left:1px solid var(--stroke);padding:26px 24px;transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.25,1)}
-  #drawer.open{pointer-events:auto}
-  #drawer.open .scrim{opacity:1}
-  #drawer.open .panel{transform:none}
-  #drawer a.dlink{display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:19px;padding:13px 0;border-bottom:1px solid var(--stroke)}
-  #drawerClose{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;float:right}
+  /* ---------- generic sections ---------- */
+  section{padding:34px 0 6px}
+  .sec-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+  .sec-row h2{font-size:21px;font-weight:800;letter-spacing:-.3px}
+  .sec-row .dots{color:var(--muted);font-weight:800;letter-spacing:2px}
 
-  /* hero */
-  .hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 70px;position:relative;overflow:hidden}
-  #particles{position:absolute;inset:0;z-index:0}
-  .hero .glow{position:absolute;border-radius:50%;filter:blur(90px);z-index:0;opacity:.5}
-  .glow.g1{width:420px;height:420px;background:#7c4dff;top:-120px;left:-120px}
-  .glow.g2{width:380px;height:380px;background:#f43f8e;bottom:-140px;right:-100px;opacity:.35}
-  .hero .wrap{position:relative;z-index:2;text-align:center}
-  .hero .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.06);border:1px solid var(--stroke);padding:8px 15px;border-radius:999px;font-size:13px;font-weight:700}
-  .hero .pill .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
-  .hero h1{font-size:40px;font-weight:800;margin:22px auto 16px;max-width:760px}
-  .hero h1 .rotator{display:inline-block;min-width:5.2em;text-align:left}
-  .hero h1 .rotator::after{content:"▍";color:var(--pink);animation:blink 1s steps(1) infinite;font-size:.8em}
-  @keyframes blink{50%{opacity:0}}
-  .hero p{color:var(--muted);font-size:16.5px;max-width:560px;margin:0 auto 28px}
-  .cta-col{display:flex;flex-direction:column;gap:11px;max-width:350px;margin:0 auto}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:16px 24px;border-radius:16px;font-weight:800;font-size:16px;border:0;cursor:pointer;transition:transform .15s,box-shadow .2s}
+  /* ---------- discover tabs ---------- */
+  .tabs{display:flex;gap:22px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;margin-bottom:14px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;background:none;border:0;font-size:15px;font-weight:600;color:var(--muted);padding:6px 2px;position:relative}
+  .tab.active{color:var(--ink);font-weight:800}
+  .tab.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:var(--green)}
+
+  /* ---------- destination cards ---------- */
+  .cards-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none;margin:0 -2px}
+  .cards-row::-webkit-scrollbar{display:none}
+  .dcard{flex:0 0 68%;max-width:290px;scroll-snap-align:start;border-radius:var(--radius);overflow:hidden;position:relative;height:340px;box-shadow:var(--shadow);cursor:pointer;border:0;padding:0;text-align:left;background:#ddd;transition:transform .2s}
+  .dcard:active{transform:scale(.98)}
+  .dcard img{width:100%;height:100%;object-fit:cover}
+  .dcard .shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 46%,rgba(9,26,17,.72))}
+  .dcard .heart{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;z-index:2}
+  .dcard .heart.fav{background:#fff;color:#e5484d}
+  .dcard .info{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.96);border-radius:18px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .dcard .info .nm{font-weight:800;font-size:16.5px;line-height:1.2}
+  .dcard .info .lc{font-size:12.5px;color:var(--muted);font-weight:600}
+  .dcard .info .rate{flex:none;background:var(--green-soft);color:var(--green);font-weight:800;font-size:12.5px;padding:6px 9px;border-radius:999px}
+
+  /* ---------- top destinations ---------- */
+  .top-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:16px;scrollbar-width:none}
+  .top-row::-webkit-scrollbar{display:none}
+  .tmini{flex:0 0 auto;display:flex;align-items:center;gap:11px;background:var(--card);border-radius:20px;padding:9px 16px 9px 9px;box-shadow:0 8px 22px rgba(15,44,31,.08);cursor:pointer;border:0;text-align:left}
+  .tmini img{width:52px;height:52px;border-radius:14px;object-fit:cover}
+  .tmini .nm{font-weight:800;font-size:15px;line-height:1.2}
+  .tmini .lc{font-size:12px;color:var(--muted);font-weight:600}
+
+  /* ---------- services ---------- */
+  .svc{display:flex;gap:14px;background:var(--card);border-radius:22px;padding:17px;margin-bottom:11px;box-shadow:0 8px 22px rgba(15,44,31,.06);align-items:flex-start}
+  .svc .ic{flex:none;width:50px;height:50px;border-radius:16px;background:var(--green-soft);display:flex;align-items:center;justify-content:center;font-size:23px}
+  .svc h3{font-size:16.5px;font-weight:800;margin-bottom:2px}
+  .svc p{font-size:13.5px;color:var(--muted)}
+
+  /* ---------- quiz card ---------- */
+  .quiz-card{background:var(--green);color:#fff;border-radius:30px;padding:26px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .quiz-card::after{content:"🎓";position:absolute;font-size:110px;right:-14px;top:-22px;opacity:.12;transform:rotate(14deg)}
+  .quiz-card h2{font-size:23px;font-weight:800;margin-bottom:6px;position:relative;z-index:1}
+  .quiz-card .qp{color:#cfe3d7;font-size:14.5px;margin-bottom:18px;position:relative;z-index:1}
+  .qstep{display:none;position:relative;z-index:1}
+  .qstep.on{display:block;animation:fadeIn .3s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .qstep .qq{font-weight:800;font-size:16.5px;margin-bottom:12px}
+  .qopts{display:grid;gap:9px}
+  .qopt{background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.22);color:#fff;text-align:left;padding:13px 15px;border-radius:15px;font-weight:600;font-size:14.5px;transition:.15s}
+  .qopt:active{background:rgba(255,255,255,.22)}
+  .qbar{height:6px;border-radius:6px;background:rgba(255,255,255,.16);margin-bottom:18px;overflow:hidden;position:relative;z-index:1}
+  .qbar i{display:block;height:100%;background:var(--gold);border-radius:6px;transition:width .4s ease}
+  .qresult{display:none;position:relative;z-index:1;text-align:center}
+  .qresult.on{display:block;animation:fadeIn .35s ease}
+  .qresult .big{font-size:40px}
+  .qresult h3{font-size:21px;margin:8px 0 6px}
+  .qresult p{color:#cfe3d7;font-size:14.5px;margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:16px;font-weight:800;font-size:15px;border:0;transition:transform .15s}
   .btn:active{transform:scale(.97)}
-  .btn-grad{background:var(--grad);color:#fff;box-shadow:0 14px 30px rgba(244,63,142,.35)}
-  .btn-glass{background:rgba(255,255,255,.06);color:#fff;border:1px solid var(--stroke);backdrop-filter:blur(8px)}
-  .counters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:640px;margin:44px auto 0}
-  .counter{background:var(--card);border:1px solid var(--stroke);border-radius:18px;padding:16px 8px;backdrop-filter:blur(8px)}
-  .counter .n{font-family:'Sora',sans-serif;font-size:27px;font-weight:800}
-  .counter .l{font-size:12px;color:var(--muted);font-weight:600}
-  .scroll-hint{margin-top:36px;color:var(--muted);font-size:12.5px;font-weight:600;letter-spacing:1px}
-  .scroll-hint span{display:block;font-size:18px;animation:bob 1.8s ease-in-out infinite}
-  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+  .btn-wa{background:#22c55e;color:#fff;width:100%}
+  .btn-light{background:#fff;color:var(--green-deep)}
+  .link-btn{background:none;border:0;color:#cfe3d7;font-weight:700;font-size:13.5px;text-decoration:underline;margin-top:13px}
 
-  /* marquee */
-  .marquee{background:var(--grad);color:#fff;overflow:hidden;padding:12px 0;transform:rotate(-1.1deg) scale(1.03)}
-  .marquee .track{display:flex;gap:32px;white-space:nowrap;font-family:'Sora',sans-serif;font-weight:700;font-size:15px;width:max-content;animation:mscroll 24s linear infinite}
-  @keyframes mscroll{to{transform:translateX(-50%)}}
+  /* ---------- contact ---------- */
+  .campus{background:var(--card);border-radius:24px;padding:20px;box-shadow:0 8px 22px rgba(15,44,31,.06);margin-bottom:12px}
+  .campus h3{font-size:17.5px;font-weight:800}
+  .campus .tg{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin:2px 0 8px}
+  .campus p{font-size:14px;color:var(--muted);margin-bottom:4px}
+  .campus a{color:var(--green);font-weight:700}
 
-  /* explorer */
-  .chips-row{display:flex;gap:9px;overflow-x:auto;padding:4px 18px 14px;margin:0 -18px;scrollbar-width:none}
-  .chips-row::-webkit-scrollbar{display:none}
-  .dchip{flex:none;background:rgba(255,255,255,.05);border:1.5px solid var(--stroke);color:var(--txt);padding:11px 18px;border-radius:999px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.2s}
-  .dchip.active{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 10px 22px rgba(244,63,142,.35)}
-  .explorer{background:var(--card);border:1px solid var(--stroke);border-radius:26px;overflow:hidden;backdrop-filter:blur(10px)}
-  .explorer .eimg{height:240px;overflow:hidden}
-  .explorer .eimg img{width:100%;height:100%;object-fit:cover;transition:opacity .35s,transform .6s}
-  .explorer .ebody{padding:24px 22px 26px}
-  .explorer h3{font-size:25px;margin-bottom:6px}
-  .explorer .etag{color:var(--pink);font-weight:700;font-size:14px;margin-bottom:12px}
-  .explorer p{color:var(--muted);font-size:15px;margin-bottom:16px}
-  .explorer ul{list-style:none}
-  .explorer li{padding:6px 0 6px 28px;position:relative;font-weight:600;font-size:14.5px}
-  .explorer li::before{content:"✓";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:rgba(0,201,183,.18);color:var(--teal);font-size:12px;text-align:center;line-height:20px}
-  .fade-swap{animation:fadeSwap .35s ease}
-  @keyframes fadeSwap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 0 118px}
+  footer .fb{font-weight:800;color:var(--ink);font-size:15.5px;margin-bottom:3px}
 
-  /* services */
-  .serv-grid{display:grid;grid-template-columns:1fr;gap:14px}
-  .serv{background:var(--card);border:1px solid var(--stroke);border-radius:22px;padding:24px 22px;transition:transform .25s,border-color .25s;will-change:transform}
-  .serv .ic{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid var(--stroke)}
-  .serv h3{font-size:18.5px;margin-bottom:7px}
-  .serv p{color:var(--muted);font-size:14.5px}
+  /* ---------- bottom nav (app style) ---------- */
+  .bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:90;width:min(430px,calc(100% - 24px));background:#fff;border-radius:28px;box-shadow:0 20px 44px rgba(15,44,31,.28);display:grid;grid-template-columns:repeat(4,1fr);padding:9px 8px}
+  .bottom-nav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--muted);padding:7px 2px;border-radius:18px;transition:.2s}
+  .bottom-nav a .bi{font-size:20px;line-height:1}
+  .bottom-nav a.active{background:var(--green);color:#fff}
 
-  /* quiz */
-  .quiz{background:linear-gradient(160deg,rgba(124,77,255,.16),rgba(244,63,142,.10) 55%,rgba(255,138,61,.10));border:1px solid rgba(124,77,255,.35);border-radius:28px;padding:28px 22px;position:relative;overflow:hidden}
-  .quiz h2{font-size:26px;margin-bottom:8px}
-  .quiz .qp{color:var(--muted);font-size:15px;margin-bottom:20px}
-  .qstep{display:none}
-  .qstep.on{display:block;animation:fadeSwap .3s ease}
-  .qstep .qq{font-family:'Sora',sans-serif;font-weight:700;font-size:18px;margin-bottom:14px}
-  .qopts{display:grid;gap:10px}
-  .qopt{background:rgba(255,255,255,.05);border:1.5px solid var(--stroke);color:var(--txt);text-align:left;padding:15px 17px;border-radius:15px;font-weight:600;font-size:15px;cursor:pointer;transition:.15s}
-  .qopt:hover,.qopt:active{border-color:var(--pink);background:rgba(244,63,142,.10)}
-  .qbar{height:7px;border-radius:7px;background:rgba(255,255,255,.10);margin-bottom:20px;overflow:hidden}
-  .qbar i{display:block;height:100%;background:var(--grad);border-radius:7px;transition:width .4s ease}
-  .qresult{display:none;text-align:center}
-  .qresult.on{display:block;animation:fadeSwap .4s ease}
-  .qresult .big{font-size:44px}
-  .qresult h3{font-size:24px;margin:10px 0 8px}
-  .qresult p{color:var(--muted);font-size:15px;max-width:480px;margin:0 auto 20px}
-  .qresult .row{display:flex;flex-direction:column;gap:10px;max-width:340px;margin:0 auto}
-  .link-btn{background:none;border:0;color:var(--muted);font-weight:700;font-size:14px;cursor:pointer;text-decoration:underline;margin-top:14px}
+  /* ---------- detail view ---------- */
+  #detail{position:fixed;inset:0;z-index:120;background:var(--bg);transform:translateY(102%);transition:transform .45s cubic-bezier(.25,.9,.25,1);overflow-y:auto;overscroll-behavior:contain}
+  #detail.open{transform:none}
+  .d-hero{position:relative;height:52svh;min-height:340px}
+  .d-hero img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+  .d-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,26,17,.28),transparent 34%,transparent 52%,rgba(9,26,17,.68))}
+  .d-topbtn{position:absolute;top:16px;z-index:4;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.24);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.45);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center}
+  #dBack{left:16px}
+  #dFav{right:16px}
+  #dFav.fav{background:#fff;color:#e5484d}
+  .d-title{position:absolute;left:20px;right:20px;bottom:18px;z-index:3;color:#fff}
+  .d-title h2{font-size:29px;font-weight:800;line-height:1.15}
+  .d-title .lc{font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+  .thumbs{position:absolute;right:14px;top:50%;transform:translateY(-50%);z-index:4;display:flex;flex-direction:column;gap:9px}
+  .thumbs button{width:52px;height:52px;border-radius:15px;overflow:hidden;border:2.5px solid rgba(255,255,255,.55);padding:0;background:none;transition:.2s}
+  .thumbs button.sel{border-color:#fff;transform:scale(1.07)}
+  .thumbs img{width:100%;height:100%;object-fit:cover}
+  .d-body{max-width:760px;margin:0 auto;padding:22px 20px 130px}
+  .d-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-bottom:22px}
+  .d-stat{background:#fff;border-radius:18px;padding:14px 8px;text-align:center;box-shadow:0 8px 20px rgba(15,44,31,.06)}
+  .d-stat .sl{font-size:12px;color:var(--muted);font-weight:600}
+  .d-stat .sv{font-size:16.5px;font-weight:800;color:var(--green);margin-top:2px}
+  .d-body h3{font-size:18px;font-weight:800;margin-bottom:8px}
+  .d-body .desc{color:#43554b;font-size:15px;margin-bottom:18px}
+  .d-points{list-style:none;margin-bottom:8px}
+  .d-points li{padding:7px 0 7px 30px;position:relative;font-weight:600;font-size:14.5px}
+  .d-points li::before{content:"✓";position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:800;text-align:center;line-height:20px}
+  .d-cta{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(430px,calc(100% - 24px));z-index:130;background:#fff;border-radius:24px;box-shadow:0 20px 44px rgba(15,44,31,.3);display:none;align-items:center;justify-content:space-between;padding:12px 12px 12px 20px;gap:10px}
+  #detail.open ~ .d-cta{display:flex}
+  .d-cta .cl small{display:block;color:var(--muted);font-weight:600;font-size:12px}
+  .d-cta .cl b{font-size:16.5px}
+  .d-cta .go{flex:none;width:56px;height:56px;border-radius:50%;background:var(--green);color:#fff;border:0;font-size:21px;display:flex;align-items:center;justify-content:center}
 
-  /* steps */
-  .steps{display:grid;gap:14px}
-  .step{display:flex;gap:16px;background:var(--card);border:1px solid var(--stroke);border-radius:20px;padding:20px}
-  .step .num{flex:none;width:50px;height:50px;border-radius:15px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:'Sora',sans-serif;font-weight:800;font-size:20px;box-shadow:0 10px 22px rgba(244,63,142,.3)}
-  .step h3{font-size:17px;margin-bottom:3px}
-  .step p{color:var(--muted);font-size:14.5px}
-
-  /* faq */
-  .faq-item{background:var(--card);border:1px solid var(--stroke);border-radius:18px;margin-bottom:11px;overflow:hidden}
-  .faq-q{width:100%;background:none;border:0;color:var(--txt);text-align:left;padding:18px 20px;font-family:'Sora',sans-serif;font-weight:700;font-size:16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .faq-q .fx{color:var(--pink);font-size:22px;font-weight:800;transition:transform .3s;flex:none}
-  .faq-item.open .fx{transform:rotate(45deg)}
-  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
-  .faq-a p{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
-
-  /* campuses */
-  .camp-grid{display:grid;gap:14px}
-  .camp{border-radius:24px;overflow:hidden;border:1px solid var(--stroke);background:var(--card)}
-  .camp .cimg{height:190px}
-  .camp .cimg img{width:100%;height:100%;object-fit:cover}
-  .camp .cbody{padding:22px}
-  .camp h3{font-size:20px;margin-bottom:4px}
-  .camp .ctag{color:var(--teal);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
-  .camp p{color:var(--muted);font-size:14.5px;margin-bottom:6px}
-  .camp a{color:#ffb3d1;font-weight:700}
-
-  /* contact strip */
-  .contact-card{background:var(--card);border:1px solid var(--stroke);border-radius:26px;padding:26px 22px}
-  .c-row{display:flex;gap:13px;padding:12px 0;border-bottom:1px dashed var(--stroke);align-items:flex-start}
-  .c-row:last-child{border-bottom:0}
-  .c-row .ci{flex:none;width:42px;height:42px;border-radius:13px;background:rgba(124,77,255,.16);display:flex;align-items:center;justify-content:center;font-size:18px}
-  .c-row .cl{font-size:11.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--pink)}
-  .c-row .cv{font-weight:700;font-size:15.5px}
-  .c-row .cv a{color:#c9b3ff}
-
-  footer{padding:34px 0 112px;text-align:center;color:var(--muted);font-size:13.5px;border-top:1px solid var(--stroke)}
-  footer .fb{font-family:'Sora',sans-serif;font-weight:800;color:#fff;font-size:17px;margin-bottom:4px}
-
-  .bottom-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:120;display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:9px;background:rgba(13,13,32,.92);backdrop-filter:blur(12px);padding:9px;border-radius:22px;border:1px solid var(--stroke);box-shadow:0 18px 40px rgba(0,0,0,.5)}
-  .bottom-bar a{display:flex;flex-direction:column;align-items:center;gap:1px;color:#fff;font-size:12px;font-weight:700;padding:9px 4px;border-radius:15px}
-  .bottom-bar a .bi{font-size:19px}
-  .bottom-bar a.wa{background:#22c55e}
-  #toTop{position:fixed;right:16px;bottom:96px;z-index:110;width:46px;height:46px;border-radius:50%;border:1px solid var(--stroke);background:rgba(13,13,32,.9);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
-  #toTop.show{opacity:1;pointer-events:auto}
-
-  .reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease}
   .reveal.in{opacity:1;transform:none}
 
+  /* ---------- desktop ---------- */
   @media(min-width:860px){
-    nav{display:block}
-    nav ul{list-style:none;display:flex;gap:28px}
-    nav a{font-weight:600;font-size:15px;color:#d9d7ee}
-    nav a:hover{color:#fff}
-    .burger{display:none}
-    .hero h1{font-size:64px}
-    .hero p{font-size:18.5px}
-    .cta-col{flex-direction:row;max-width:none;justify-content:center}
-    .counters{grid-template-columns:repeat(4,1fr)}
-    section{padding:88px 0}
-    .sec-head h2{font-size:38px}
-    .chips-row{margin:0;padding:4px 0 16px;flex-wrap:wrap;overflow:visible}
-    .explorer{display:grid;grid-template-columns:1.05fr 1fr}
-    .explorer .eimg{height:auto;min-height:380px}
-    .explorer .ebody{padding:36px 34px}
-    .serv-grid{grid-template-columns:repeat(3,1fr)}
-    .steps{grid-template-columns:repeat(5,1fr)}
-    .step{flex-direction:column}
-    .camp-grid{grid-template-columns:1fr 1fr}
-    .quiz{padding:42px 40px}
+    .splash{margin:14px 0 0;border-radius:34px;height:86svh}
+    .splash-mid h1{font-size:56px}
+    .splash-mid p{font-size:18px}
+    .dcard{flex-basis:31%}
+    .cards-row{flex-wrap:wrap;overflow:visible}
+    .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+    .camp-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
     .qopts{grid-template-columns:1fr 1fr}
-    .qresult .row{flex-direction:row;max-width:none;justify-content:center}
-    .bottom-bar{display:none}
-    #toTop{bottom:26px}
+    .bottom-nav{display:none}
     footer{padding-bottom:36px}
+    .sec-row h2{font-size:25px}
+    section{padding:44px 0 8px}
+    .d-body{padding-bottom:60px}
+    .d-cta{position:sticky;bottom:18px;transform:none;left:auto;margin:22px auto 0}
+    #detail.open ~ .d-cta{display:flex}
   }
 </style>
 </head>
 <body>
 
-<div id="progress"></div>
+<div class="app">
 
-<header id="siteHeader">
-  <div class="wrap">
-    <a class="brand" href="#top">
-      <img src="assets/logo.webp" alt="Innova logo">
-      <span><span class="bn">INNOVA</span><br><span class="bs">Education Consultant</span></span>
-    </a>
-    <nav>
-      <ul>
-        <li><a href="#destinations">Destinations</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#quiz">Eligibility Check</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#campuses">Campuses</a></li>
-        <li><a href="#faq">FAQs</a></li>
-      </ul>
-    </nav>
-    <a class="call-chip" href="tel:+923111432111">☎ 03 111 432 111</a>
-    <button class="burger" id="burgerBtn" aria-label="Open menu">☰</button>
-  </div>
-</header>
-
-<div id="drawer" aria-hidden="true">
-  <div class="scrim" id="drawerScrim"></div>
-  <div class="panel">
-    <button id="drawerClose" aria-label="Close menu">✕</button>
-    <div style="font-family:'Sora',sans-serif;font-weight:800;font-size:15px;color:var(--pink);letter-spacing:1.4px;margin-bottom:16px">MENU</div>
-    <a class="dlink" href="#destinations">🌍 Destinations</a>
-    <a class="dlink" href="#services">🛠️ Services</a>
-    <a class="dlink" href="#quiz">🎯 Eligibility Check</a>
-    <a class="dlink" href="#process">🗺️ Process</a>
-    <a class="dlink" href="#campuses">📍 Campuses</a>
-    <a class="dlink" href="#faq">💬 FAQs</a>
-    <a class="dlink" href="#contact">📞 Contact</a>
-    <a class="btn btn-grad" style="width:100%;margin-top:22px" href="https://wa.me/923273280000?text=Assalam-o-Alaikum,%20I%20want%20a%20free%20consultation%20about%20studying%20abroad." target="_blank" rel="noopener">💬 WhatsApp Us</a>
-  </div>
-</div>
-
-<div class="hero" id="top">
-  <canvas id="particles"></canvas>
-  <div class="glow g1"></div><div class="glow g2"></div>
-  <div class="wrap">
-    <span class="pill"><span class="dot"></span> Admissions open for upcoming intakes</span>
-    <h1>Study in <span class="rotator grad-text" id="rotator">the UK</span><br>We make it happen.</h1>
-    <p>Innova Education Consultant takes Pakistani students from first counselling to visa approval — university selection, applications, scholarships and complete visa files, handled by one expert team.</p>
-    <div class="cta-col">
-      <a class="btn btn-grad" href="#quiz">🎯 Check my eligibility — free</a>
-      <a class="btn btn-glass" href="#destinations">Explore destinations ↓</a>
+  <!-- splash -->
+  <div class="splash" id="home">
+    <img class="bg" src="assets/hero.webp" alt="Student dreaming of studying abroad">
+    <div class="splash-top">
+      <div class="brand"><img src="assets/logo.webp" alt="Innova"> INNOVA</div>
+      <a class="call" href="tel:+923111432111">☎ 03 111 432 111</a>
     </div>
-    <div class="counters">
-      <div class="counter"><div class="n"><span data-count="8">0</span>+</div><div class="l">Study destinations</div></div>
-      <div class="counter"><div class="n"><span data-count="6">0</span></div><div class="l">Services under one roof</div></div>
-      <div class="counter"><div class="n"><span data-count="2">0</span></div><div class="l">Campuses — Faisalabad &amp; Mianwali</div></div>
-      <div class="counter"><div class="n"><span data-count="100">0</span>%</div><div class="l">Free first consultation</div></div>
+    <div class="splash-mid">
+      <h1>Explore Your<br>Future Journey</h1>
+      <p>Let's make your life better — one degree, one country, one visa at a time.</p>
     </div>
-    <div class="scroll-hint"><span>⌄</span>SCROLL</div>
-  </div>
-</div>
-
-<div class="marquee" aria-hidden="true">
-  <div class="track" id="marqueeTrack"></div>
-</div>
-
-<section id="destinations">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Destination Explorer 🌍</span>
-      <h2>Tap a country. See your future there.</h2>
-      <p>Eight destinations, one decision. Explore each one — then take the 60-second eligibility check and we'll match you properly.</p>
-    </div>
-    <div class="chips-row" id="chipsRow"></div>
-    <div class="explorer reveal" id="explorer">
-      <div class="eimg"><img id="exImg" src="assets/uk.jpg" alt="Destination"></div>
-      <div class="ebody" id="exBody">
-        <h3 id="exName">United Kingdom</h3>
-        <div class="etag" id="exTag"></div>
-        <p id="exDesc"></p>
-        <ul id="exPoints"></ul>
-        <a class="btn btn-grad" id="exCta" style="margin-top:20px" target="_blank" rel="noopener" href="#">Ask about this destination 💬</a>
-      </div>
+    <div class="splash-go">
+      <span class="chev">⌃</span>
+      <button class="go-btn" onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})">Go</button>
+      <small>Admissions open — start exploring</small>
     </div>
   </div>
-</section>
 
-<section id="services" style="padding-top:8px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">What we do 🛠️</span>
-      <h2>End-to-end. Zero guesswork.</h2>
-      <p>The study abroad process is dozens of small steps where one mistake costs an intake. We run the whole stack with you.</p>
+  <!-- discover -->
+  <section id="discover">
+    <div class="sec-row"><h2>Discover</h2><span class="dots">•••</span></div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="popular">Popular</button>
+      <button class="tab" data-filter="affordable">Affordable</button>
+      <button class="tab" data-filter="work">Work Rights</button>
+      <button class="tab" data-filter="noielts">No IELTS Routes</button>
     </div>
-    <div class="serv-grid">
-      <div class="serv tilt reveal"><div class="ic">🎓</div><h3>Counselling &amp; Assessment</h3><p>Your grades, English level and budget reviewed honestly — then a realistic route mapped out. First session is free.</p></div>
-      <div class="serv tilt reveal"><div class="ic">🏛️</div><h3>University Selection</h3><p>Shortlists matched to your profile and career goals across partner universities in 8+ countries.</p></div>
-      <div class="serv tilt reveal"><div class="ic">📝</div><h3>Application Submission</h3><p>Complete, accurate applications prepared and submitted on time — every document checked before it leaves.</p></div>
-      <div class="serv tilt reveal"><div class="ic">💸</div><h3>Scholarship Guidance</h3><p>We hunt down the scholarships and fee discounts you qualify for and apply alongside your admission.</p></div>
-      <div class="serv tilt reveal"><div class="ic">🛂</div><h3>Visa Filing &amp; Prep</h3><p>Complete visa file preparation, financial documentation guidance and interview preparation where required.</p></div>
-      <div class="serv tilt reveal"><div class="ic">🧳</div><h3>Travel &amp; Settlement</h3><p>Accommodation guidance, travel planning and a proper pre-departure briefing — so you land ready, not lost.</p></div>
-    </div>
-  </div>
-</section>
+    <div class="cards-row" id="cardsRow"></div>
+  </section>
 
-<section id="quiz" style="padding-top:8px">
-  <div class="wrap">
-    <div class="quiz reveal">
-      <span class="tag">60-second check ⚡</span>
-      <h2>Which country fits <span class="grad-text">you</span>?</h2>
-      <p class="qp">Answer 4 quick questions. Get an instant recommendation — then send it straight to our counsellors on WhatsApp if you want the full picture.</p>
+  <!-- top destinations -->
+  <section>
+    <div class="sec-row"><h2>Top Destinations</h2><span class="dots">•••</span></div>
+    <div class="top-row" id="topRow"></div>
+  </section>
+
+  <!-- services -->
+  <section id="services">
+    <div class="sec-row"><h2>What We Handle For You</h2><span class="dots">•••</span></div>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ic">🎓</div><div><h3>Free Counselling &amp; Assessment</h3><p>Your grades, English level and budget reviewed honestly — then a realistic route mapped out. First session costs nothing.</p></div></div>
+      <div class="svc reveal"><div class="ic">🏛️</div><div><h3>University Shortlisting</h3><p>Universities matched to your profile and career plans across 8+ countries — not just the famous names.</p></div></div>
+      <div class="svc reveal"><div class="ic">📝</div><div><h3>Applications, Done Right</h3><p>Complete applications submitted on time, with every document checked before it goes out.</p></div></div>
+      <div class="svc reveal"><div class="ic">💸</div><div><h3>Scholarship Hunting</h3><p>We find the scholarships and fee discounts you qualify for and apply alongside your admission.</p></div></div>
+      <div class="svc reveal"><div class="ic">🛂</div><div><h3>Visa File &amp; Interview Prep</h3><p>Complete visa file preparation, financial documentation guidance and interview preparation where required.</p></div></div>
+      <div class="svc reveal"><div class="ic">🧳</div><div><h3>Pre-Departure Briefing</h3><p>Flights, accommodation and what to expect when you land — so you arrive confident, not confused.</p></div></div>
+    </div>
+  </section>
+
+  <!-- quiz -->
+  <section id="quiz">
+    <div class="quiz-card reveal">
+      <h2>Find your country in 60 seconds ⚡</h2>
+      <p class="qp">Four quick questions — get an instant match, then send it to a counsellor on WhatsApp for the full picture.</p>
       <div class="qbar"><i id="qFill" style="width:0%"></i></div>
-
       <div class="qstep on" data-step="0">
         <div class="qq">1️⃣ Your last qualification?</div>
         <div class="qopts">
@@ -338,19 +256,17 @@
           <button class="qopt" data-q="qual" data-v="Master">Master's degree</button>
         </div>
       </div>
-
       <div class="qstep" data-step="1">
         <div class="qq">2️⃣ Your English test situation?</div>
         <div class="qopts">
           <button class="qopt" data-q="eng" data-v="IELTS done">IELTS / PTE already done ✅</button>
-          <button class="qopt" data-q="eng" data-v="Planning to take a test">Planning to take one soon</button>
-          <button class="qopt" data-q="eng" data-v="Prefer without IELTS">I'd prefer options without IELTS</button>
+          <button class="qopt" data-q="eng" data-v="Planning a test">Planning to take one soon</button>
+          <button class="qopt" data-q="eng" data-v="Prefer without IELTS">Prefer options without IELTS</button>
           <button class="qopt" data-q="eng" data-v="Not sure">Not sure — guide me</button>
         </div>
       </div>
-
       <div class="qstep" data-step="2">
-        <div class="qq">3️⃣ Yearly budget for tuition (approx)?</div>
+        <div class="qq">3️⃣ Yearly tuition budget (approx)?</div>
         <div class="qopts">
           <button class="qopt" data-q="budget" data-v="Under 15 lakh">Under PKR 15 lakh</button>
           <button class="qopt" data-q="budget" data-v="15-30 lakh">PKR 15 – 30 lakh</button>
@@ -358,305 +274,235 @@
           <button class="qopt" data-q="budget" data-v="50 lakh plus">PKR 50 lakh +</button>
         </div>
       </div>
-
       <div class="qstep" data-step="3">
-        <div class="qq">4️⃣ What matters most to you?</div>
+        <div class="qq">4️⃣ What matters most?</div>
         <div class="qopts">
           <button class="qopt" data-q="priority" data-v="Lowest cost">Lowest possible cost 💸</button>
-          <button class="qopt" data-q="priority" data-v="Fast and smooth visa">Fast, smooth visa process 🛂</button>
+          <button class="qopt" data-q="priority" data-v="Fast smooth visa">Fast, smooth visa 🛂</button>
           <button class="qopt" data-q="priority" data-v="Top ranked university">Top-ranked university 🏆</button>
-          <button class="qopt" data-q="priority" data-v="Settle abroad after studies">Settling abroad afterwards 🏡</button>
+          <button class="qopt" data-q="priority" data-v="Settle abroad">Settling abroad afterwards 🏡</button>
         </div>
       </div>
-
       <div class="qresult" id="qResult">
         <div class="big">🎯</div>
         <h3 id="qrTitle"></h3>
         <p id="qrText"></p>
-        <div class="row">
-          <a class="btn btn-grad" id="qrWa" target="_blank" rel="noopener" href="#">💬 Send my result to a counsellor</a>
-          <a class="btn btn-glass" href="#destinations">Explore destinations</a>
-        </div>
+        <a class="btn btn-wa" id="qrWa" target="_blank" rel="noopener" href="#">💬 Send my result to a counsellor</a>
         <button class="link-btn" id="qrRestart">↺ Start again</button>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="process" style="padding-top:8px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">The process 🗺️</span>
-      <h2>Five steps between you and your visa</h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div class="num">1</div><div><h3>Assessment</h3><p>Free profile review — grades, budget, goals. Honest answers from day one.</p></div></div>
-      <div class="step reveal"><div class="num">2</div><div><h3>Destination Lock-In</h3><p>Country, university and course chosen to fit your profile — not a sales script.</p></div></div>
-      <div class="step reveal"><div class="num">3</div><div><h3>Application</h3><p>We prepare, check and submit — then chase your offer letter down.</p></div></div>
-      <div class="step reveal"><div class="num">4</div><div><h3>Visa Filing</h3><p>Complete file, correct financials, interview prep where needed.</p></div></div>
-      <div class="step reveal"><div class="num">5</div><div><h3>Departure</h3><p>Briefing, accommodation and travel sorted. You fly out ready. 🛫</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="campuses" style="padding-top:8px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Our campuses 📍</span>
-      <h2>Walk in. Talk to a human.</h2>
-    </div>
+  <!-- campuses / contact -->
+  <section id="contact">
+    <div class="sec-row"><h2>Visit Us</h2><span class="dots">•••</span></div>
     <div class="camp-grid">
-      <div class="camp reveal">
-        <div class="cimg"><img src="assets/student.jpg" alt="Faisalabad head office"></div>
-        <div class="cbody">
-          <h3>Faisalabad — Head Office</h3>
-          <div class="ctag">Main Campus</div>
-          <p>2nd Floor, P-7 Nadeem Tower, Near Al Baraka Bank, Susan Road, Faisalabad</p>
-          <p>📞 <a href="tel:+923273280000">+92 327 3280000</a> · UAN <a href="tel:+923111432111">03 111 432 111</a></p>
-          <p>✉️ <a href="mailto:apply@innovaconsultant.com">apply@innovaconsultant.com</a></p>
-        </div>
+      <div class="campus reveal">
+        <h3>Faisalabad — Head Office</h3>
+        <div class="tg">Main Campus</div>
+        <p>2nd Floor, P-7 Nadeem Tower, Near Al Baraka Bank, Susan Road, Faisalabad</p>
+        <p>📞 <a href="tel:+923273280000">+92 327 3280000</a> · UAN <a href="tel:+923111432111">03 111 432 111</a></p>
+        <p>✉️ <a href="mailto:apply@innovaconsultant.com">apply@innovaconsultant.com</a></p>
       </div>
-      <div class="camp reveal">
-        <div class="cimg"><img src="assets/visa.webp" alt="Mianwali campus"></div>
-        <div class="cbody">
-          <h3>Mianwali Campus</h3>
-          <div class="ctag">Now Open</div>
-          <p>PAF Road, Mianwali, Punjab</p>
-          <p>📞 <a href="tel:+923273280009">+92 327 3280009</a></p>
-          <p>📸 <a href="https://www.instagram.com/innovamianwali" target="_blank" rel="noopener">@innovamianwali on Instagram</a></p>
-        </div>
+      <div class="campus reveal">
+        <h3>Mianwali Campus</h3>
+        <div class="tg">Now Open</div>
+        <p>PAF Road, Mianwali, Punjab</p>
+        <p>📞 <a href="tel:+923273280009">+92 327 3280009</a></p>
+        <p>📸 <a href="https://www.instagram.com/innovamianwali" target="_blank" rel="noopener">@innovamianwali</a></p>
       </div>
     </div>
-  </div>
-</section>
+    <div class="campus reveal">
+      <p style="margin:0">🕘 <b style="color:var(--ink)">Office hours:</b> Monday – Saturday, 9:00 AM – 6:00 PM · First consultation is always free.</p>
+    </div>
+  </section>
 
-<section id="faq" style="padding-top:8px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">FAQs 💬</span>
-      <h2>Before you ask…</h2>
-    </div>
-    <div id="faqList">
-      <div class="faq-item reveal"><button class="faq-q">Am I eligible to study abroad?<span class="fx">+</span></button><div class="faq-a"><p>Eligibility depends on your grades, any study gap, your English level and your budget. Take the 60-second check above for a quick steer, or visit a campus with your documents for a full free assessment.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Can I apply without IELTS?<span class="fx">+</span></button><div class="faq-a"><p>For some countries and universities, yes — alternatives include other English tests, an English proficiency certificate, or a university's internal test. The right route depends on your destination, so ask our team before ruling anything out.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">Do you help with scholarships?<span class="fx">+</span></button><div class="faq-a"><p>Yes. Many universities offer partial scholarships and tuition discounts for Pakistani students. We identify what you qualify for and submit scholarship applications together with your admission application.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">What does the consultancy cost?<span class="fx">+</span></button><div class="faq-a"><p>Your first consultation and profile assessment are completely free at both campuses. Any processing charges are explained clearly in advance — no hidden costs.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q">How long does the process take?<span class="fx">+</span></button><div class="faq-a"><p>From a few weeks to a few months depending on the country and intake. Starting early protects your choice of universities and scholarships, so the best time to visit us is now.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" style="padding-top:8px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Contact 📞</span>
-      <h2>Start with a free conversation</h2>
-      <p>Call, WhatsApp or walk in — students and parents are equally welcome at both campuses.</p>
-    </div>
-    <div class="contact-card reveal">
-      <div class="c-row"><div class="ci">☎️</div><div><div class="cl">UAN</div><div class="cv"><a href="tel:+923111432111">03 111 432 111</a></div></div></div>
-      <div class="c-row"><div class="ci">📱</div><div><div class="cl">WhatsApp — Head Office</div><div class="cv"><a href="https://wa.me/923273280000" target="_blank" rel="noopener">+92 327 3280000</a></div></div></div>
-      <div class="c-row"><div class="ci">📱</div><div><div class="cl">WhatsApp — Mianwali Campus</div><div class="cv"><a href="https://wa.me/923273280009" target="_blank" rel="noopener">+92 327 3280009</a></div></div></div>
-      <div class="c-row"><div class="ci">✉️</div><div><div class="cl">Email</div><div class="cv"><a href="mailto:apply@innovaconsultant.com">apply@innovaconsultant.com</a></div></div></div>
-      <div class="c-row"><div class="ci">🕘</div><div><div class="cl">Hours</div><div class="cv">Monday – Saturday · 9:00 AM – 6:00 PM</div></div></div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
+  <footer>
     <div class="fb">INNOVA EDUCATION CONSULTANT</div>
     <div>© 2026 Innova Education Consultant (SMC-Pvt) Ltd · Faisalabad · Mianwali</div>
-    <div style="margin-top:6px">Your future called — it said start now. 🚀</div>
-  </div>
-</footer>
-
-<div class="bottom-bar">
-  <a href="tel:+923111432111"><span class="bi">📞</span>Call UAN</a>
-  <a class="wa" href="https://wa.me/923273280000?text=Assalam-o-Alaikum,%20I%20want%20a%20free%20consultation%20about%20studying%20abroad." target="_blank" rel="noopener"><span class="bi">💬</span>WhatsApp</a>
-  <a href="#quiz"><span class="bi">🎯</span>Eligibility</a>
+  </footer>
 </div>
 
-<button id="toTop" aria-label="Back to top">↑</button>
+<!-- bottom nav -->
+<nav class="bottom-nav" id="bottomNav">
+  <a href="#home" data-nav="home" class="active"><span class="bi">🏠</span>Home</a>
+  <a href="#discover" data-nav="discover"><span class="bi">🧭</span>Discover</a>
+  <a href="#quiz" data-nav="quiz"><span class="bi">🎯</span>My Match</a>
+  <a href="#contact" data-nav="contact"><span class="bi">📍</span>Visit Us</a>
+</nav>
+
+<!-- detail view -->
+<div id="detail" aria-hidden="true">
+  <div class="d-hero">
+    <img id="dImg" src="assets/uk.jpg" alt="Destination">
+    <button class="d-topbtn" id="dBack" aria-label="Back">←</button>
+    <button class="d-topbtn" id="dFav" aria-label="Save">♡</button>
+    <div class="thumbs" id="dThumbs"></div>
+    <div class="d-title"><h2 id="dName"></h2><div class="lc" id="dLoc"></div></div>
+  </div>
+  <div class="d-body">
+    <div class="d-stats">
+      <div class="d-stat"><div class="sl">Intakes</div><div class="sv" id="dIntakes"></div></div>
+      <div class="d-stat"><div class="sl">Work Rights</div><div class="sv" id="dWork"></div></div>
+      <div class="d-stat"><div class="sl">IELTS</div><div class="sv" id="dIelts"></div></div>
+    </div>
+    <h3>Description</h3>
+    <p class="desc" id="dDesc"></p>
+    <h3>Why students choose it</h3>
+    <ul class="d-points" id="dPoints"></ul>
+  </div>
+</div>
+<div class="d-cta">
+  <div class="cl"><small>Free consultation</small><b id="dCtaText">Ask about the UK</b></div>
+  <a class="go" id="dGo" target="_blank" rel="noopener" href="#" aria-label="Enquire on WhatsApp">→</a>
+</div>
 
 <script>
-/* ---------- header + progress ---------- */
-var header=document.getElementById('siteHeader'), prog=document.getElementById('progress'), toTop=document.getElementById('toTop');
-window.addEventListener('scroll',function(){
-  var y=window.scrollY;
-  header.classList.toggle('scrolled',y>30);
-  var h=document.documentElement.scrollHeight-innerHeight;
-  prog.style.width=(h>0?(y/h)*100:0)+'%';
-  toTop.classList.toggle('show',y>700);
-},{passive:true});
-toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
-
-/* ---------- drawer ---------- */
-var drawer=document.getElementById('drawer');
-function setDrawer(open){drawer.classList.toggle('open',open);drawer.setAttribute('aria-hidden',open?'false':'true');document.body.style.overflow=open?'hidden':'';}
-document.getElementById('burgerBtn').addEventListener('click',function(){setDrawer(true)});
-document.getElementById('drawerClose').addEventListener('click',function(){setDrawer(false)});
-document.getElementById('drawerScrim').addEventListener('click',function(){setDrawer(false)});
-drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
-
-/* ---------- particle canvas ---------- */
-(function(){
-  var cv=document.getElementById('particles'),ctx=cv.getContext('2d'),W,H,pts=[],mouse={x:-999,y:-999};
-  var COLORS=['124,77,255','244,63,142','255,138,61','0,201,183'];
-  function resize(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;
-    var n=Math.min(90,Math.floor(W*H/16000));pts=[];
-    for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45,r:Math.random()*1.9+.6,c:COLORS[i%4]});
-  }
-  resize();addEventListener('resize',resize);
-  cv.parentElement.addEventListener('mousemove',function(e){var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
-  cv.parentElement.addEventListener('touchmove',function(e){var r=cv.getBoundingClientRect(),t=e.touches[0];mouse.x=t.clientX-r.left;mouse.y=t.clientY-r.top},{passive:true});
-  (function loop(){
-    ctx.clearRect(0,0,W,H);
-    pts.forEach(function(p){
-      p.x+=p.vx;p.y+=p.vy;
-      if(p.x<0||p.x>W)p.vx*=-1; if(p.y<0||p.y>H)p.vy*=-1;
-      var dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.sqrt(dx*dx+dy*dy);
-      if(d<110&&d>0){p.x+=dx/d*1.1;p.y+=dy/d*1.1;}
-      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fillStyle='rgba('+p.c+',.85)';ctx.fill();
-    });
-    for(var i=0;i<pts.length;i++)for(var j=i+1;j<pts.length;j++){
-      var a=pts[i],b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;
-      if(d<11500){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle='rgba(150,140,255,'+(0.14*(1-d/11500))+')';ctx.lineWidth=1;ctx.stroke();}
-    }
-    requestAnimationFrame(loop);
-  })();
-})();
-
-/* ---------- rotating headline ---------- */
-(function(){
-  var words=['the UK','Cyprus','the USA','Canada','Australia','South Korea','China','Europe'];
-  var el=document.getElementById('rotator'),wi=0,ci=words[0].length,del=false;
-  setInterval(function(){
-    var w=words[wi];
-    if(!del){ci++;if(ci>=w.length+14){del=true;}}
-    else{ci--;if(ci<=0){del=false;wi=(wi+1)%words.length;w=words[wi];ci=0;}}
-    el.textContent=words[wi].substring(0,Math.max(0,Math.min(ci,words[wi].length)));
-  },del?40:75);
-  setInterval(function(){var w=words[wi];el.textContent=w.substring(0,Math.min(Math.max(ci,0),w.length));},400);
-})();
-
-/* ---------- marquee ---------- */
-(function(){
-  var items='✦ FREE CONSULTATION ✦ 8+ DESTINATIONS ✦ SCHOLARSHIP GUIDANCE ✦ VISA FILE PREPARATION ✦ WITH & WITHOUT IELTS ✦ FAISALABAD — MIANWALI ✦ ';
-  document.getElementById('marqueeTrack').innerHTML='<span>'+items+'</span><span>'+items+'</span>';
-})();
-
-/* ---------- counters ---------- */
-var cio=new IntersectionObserver(function(es){es.forEach(function(e){
-  if(!e.isIntersecting)return; cio.unobserve(e.target);
-  var end=+e.target.dataset.count,t0=null;
-  function tick(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);}
-  requestAnimationFrame(tick);
-})},{threshold:.5});
-document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
-
-/* ---------- destination explorer ---------- */
 var DEST={
-  uk:{name:'United Kingdom',flag:'🇬🇧',img:'assets/uk.jpg',tag:'The classic choice — prestige plus post-study work',desc:'Home to some of the world\u2019s most recognised universities and a straightforward student visa route, the UK remains the first choice for Pakistani students who want a degree that opens doors everywhere.',points:['Graduate Route — stay and work after your degree','Wide range of intakes throughout the year','Scholarships and bursaries for international students']},
-  cyprus:{name:'Cyprus',flag:'🇨🇾',img:'assets/cyprus.jpg',tag:'Europe\u2019s best-value degree',desc:'A European degree at a fraction of Western Europe\u2019s cost, with a smooth visa process and English-taught programmes. Cyprus is the smart-money destination most students overlook.',points:['Affordable tuition and living costs','Simple, student-friendly visa process','English-taught bachelor\u2019s and master\u2019s programmes']},
-  usa:{name:'United States',flag:'🇺🇸',img:'assets/usa.jpg',tag:'The biggest stage in world education',desc:'The USA offers unmatched university choice, research opportunities and campus life. With the right profile and preparation, it is very much within reach.',points:['World-leading universities and research funding','Flexible programme and major choices','Optional Practical Training (OPT) work experience']},
-  canada:{name:'Canada',flag:'🇨🇦',img:'assets/canada.jpg',tag:'Study today, settle tomorrow',desc:'Canada combines quality public education with post-graduation work permits and genuine pathways to permanent residence — ideal for students thinking long-term.',points:['Post-Graduation Work Permit after studies','Pathways toward permanent residence','Safe, welcoming cities for international students']},
-  australia:{name:'Australia',flag:'🇦🇺',img:'assets/australia.jpg',tag:'Top degrees, unbeatable lifestyle',desc:'Globally ranked universities, generous student work rights and post-study visas make Australia a favourite for students who want both a career and a life.',points:['Post-study work visas available','Part-time work rights during studies','Degrees recognised by employers worldwide']},
-  korea:{name:'South Korea',flag:'🇰🇷',img:'assets/korea.jpg',tag:'Tech, innovation and scholarships',desc:'South Korea is rising fast — advanced technology programmes, generous government and university scholarships, and a culture Pakistani students already love.',points:['Strong scholarship programmes (including GKS)','Leading technology and engineering universities','Affordable compared to Western destinations']},
-  china:{name:'China',flag:'🇨🇳',img:'assets/china.jpg',tag:'Best-value MBBS and engineering',desc:'China offers internationally recognised MBBS and engineering programmes at costs far below the West, with scholarship routes for strong students.',points:['Affordable MBBS and engineering degrees','Government and university scholarships','Modern campuses and teaching hospitals']},
-  europe:{name:'Europe',flag:'🇪🇺',img:'assets/europe.jpg',tag:'One visa, a whole continent',desc:'From low-tuition public universities to English-taught programmes across the Schengen zone, Europe gives you a degree plus a continent to explore.',points:['Low and no-tuition options at public universities','Travel across Schengen countries on one visa','Growing range of English-taught programmes']}
+  uk:{name:'United Kingdom',flag:'🇬🇧',img:'assets/uk.jpg',loc:'London · Manchester · Birmingham',badge:'⭐ Popular',cats:['popular','work'],intakes:'3 / year',work:'2 yrs post-study',ielts:'6.0+',desc:'Home to some of the world\u2019s most recognised universities and a clear, well-trodden student visa route. A UK degree carries weight with employers everywhere — and the Graduate Route lets you stay and work after you finish.',points:['Graduate Route — work in the UK after your degree','Multiple intakes across the year','Scholarships and bursaries for Pakistani students','Degrees recognised by employers worldwide']},
+  cyprus:{name:'Cyprus',flag:'🇨🇾',img:'assets/cyprus.jpg',loc:'Nicosia · Limassol · Famagusta',badge:'💸 Best value',cats:['affordable','noielts'],intakes:'2 / year',work:'Part-time jobs',ielts:'Flexible',desc:'A European degree at a fraction of Western Europe\u2019s cost, with English-taught programmes and one of the smoothest student visa processes anywhere. The smart-money destination most students overlook.',points:['Among the lowest tuition in Europe','Simple, student-friendly visa process','English-taught bachelor\u2019s and master\u2019s degrees','Safe, sunny and welcoming for students']},
+  usa:{name:'United States',flag:'🇺🇸',img:'assets/usa.jpg',loc:'New York · California · Texas',badge:'🏆 Top ranked',cats:['popular'],intakes:'2 / year',work:'OPT 1–3 yrs',ielts:'6.0+',desc:'The biggest stage in world education — unmatched university choice, research funding and campus life. With the right profile and proper interview preparation, the USA is very much within reach.',points:['World-leading universities and research','Flexible majors and programme choices','OPT work experience after graduation','Huge range of scholarships for strong profiles']},
+  canada:{name:'Canada',flag:'🇨🇦',img:'assets/canada.jpg',loc:'Toronto · Vancouver · Calgary',badge:'🏡 Settle path',cats:['popular','work'],intakes:'3 / year',work:'PGWP up to 3 yrs',ielts:'6.0+',desc:'Canada pairs quality public education with post-graduation work permits and genuine pathways to permanent residence — the destination for students thinking long-term, not just degree-term.',points:['Post-Graduation Work Permit after studies','Real pathways toward permanent residence','Safe, multicultural cities','Part-time work rights while you study']},
+  australia:{name:'Australia',flag:'🇦🇺',img:'assets/australia.jpg',loc:'Sydney · Melbourne · Brisbane',badge:'☀️ Lifestyle',cats:['work'],intakes:'2–3 / year',work:'2+ yrs post-study',ielts:'6.0+',desc:'Globally ranked universities, generous student work rights and post-study visas — plus a lifestyle that\u2019s hard to beat. Australia is the full package for career and life.',points:['Post-study work visas available','Work part-time during your studies','Degrees recognised worldwide','High quality of life for students']},
+  korea:{name:'South Korea',flag:'🇰🇷',img:'assets/korea.jpg',loc:'Seoul · Busan · Daejeon',badge:'🎌 Scholarships',cats:['affordable','noielts'],intakes:'2 / year',work:'Part-time jobs',ielts:'Flexible',desc:'South Korea is rising fast — advanced technology programmes, generous government and university scholarships, and tuition that undercuts the West. K-culture comes free.',points:['Strong scholarship programmes, including GKS','Leading technology and engineering universities','Affordable tuition and living costs','English-taught programmes available']},
+  china:{name:'China',flag:'🇨🇳',img:'assets/china.jpg',loc:'Beijing · Shanghai · Wuhan',badge:'🩺 MBBS value',cats:['affordable'],intakes:'2 / year',work:'Internships',ielts:'Not required*',desc:'Internationally recognised MBBS and engineering programmes at costs far below the West, taught in modern universities and teaching hospitals — with scholarship routes for strong students.',points:['Best-value MBBS and engineering degrees','Government and university scholarships','Modern campuses and teaching hospitals','English-medium programmes available']},
+  europe:{name:'Europe',flag:'🇪🇺',img:'assets/europe.jpg',loc:'Germany · Hungary · Poland & more',badge:'🌍 Schengen',cats:['affordable','work'],intakes:'2 / year',work:'Varies by country',ielts:'Varies',desc:'Low-tuition public universities, a growing range of English-taught programmes, and one visa that opens a whole continent. Europe rewards students who plan smart.',points:['Low and no-tuition options at public universities','Travel the Schengen zone on one visa','English-taught programmes growing every year','Post-study stay-back options in many countries']}
 };
-var chipsRow=document.getElementById('chipsRow'),currentKey=null;
-Object.keys(DEST).forEach(function(k){
-  var b=document.createElement('button');b.className='dchip';b.dataset.key=k;b.textContent=DEST[k].flag+' '+DEST[k].name;
-  b.addEventListener('click',function(){showDest(k)});chipsRow.appendChild(b);
-});
-function showDest(k){
-  if(k===currentKey)return; currentKey=k;
-  chipsRow.querySelectorAll('.dchip').forEach(function(c){c.classList.toggle('active',c.dataset.key===k)});
-  var d=DEST[k],img=document.getElementById('exImg'),body=document.getElementById('exBody');
-  img.style.opacity=0;
-  setTimeout(function(){
-    img.src=d.img;img.alt=d.name;
-    document.getElementById('exName').textContent=d.flag+' '+d.name;
-    document.getElementById('exTag').textContent=d.tag;
-    document.getElementById('exDesc').textContent=d.desc;
-    document.getElementById('exPoints').innerHTML=d.points.map(function(p){return '<li>'+p+'</li>'}).join('');
-    document.getElementById('exCta').href='https://wa.me/923273280000?text='+encodeURIComponent('Assalam-o-Alaikum, I want information about studying in '+d.name+'.');
-    img.onload=function(){img.style.opacity=1}; img.style.opacity=1;
-    body.classList.remove('fade-swap'); void body.offsetWidth; body.classList.add('fade-swap');
-  },180);
-}
-showDest('uk');
+var ORDER=['uk','cyprus','usa','canada','australia','korea','china','europe'];
+var favs={};
+try{favs=JSON.parse(localStorage.getItem('innovaFavs')||'{}')}catch(e){favs={}}
+function saveFavs(){try{localStorage.setItem('innovaFavs',JSON.stringify(favs))}catch(e){}}
 
-/* ---------- tilt cards (desktop) ---------- */
-if(matchMedia('(hover:hover)').matches){
-  document.querySelectorAll('.tilt').forEach(function(card){
-    card.addEventListener('mousemove',function(e){
-      var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-      card.style.transform='perspective(800px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-3px)';
-      card.style.borderColor='rgba(244,63,142,.45)';
+/* ---------- cards ---------- */
+var cardsRow=document.getElementById('cardsRow');
+function renderCards(filter){
+  cardsRow.innerHTML='';
+  ORDER.forEach(function(k){
+    var d=DEST[k];
+    if(filter!=='all'&&d.cats.indexOf(filter)===-1)return;
+    var b=document.createElement('button');b.className='dcard';b.setAttribute('aria-label','View '+d.name);
+    b.innerHTML='<img src="'+d.img+'" alt="'+d.name+'"><div class="shade"></div>'+
+      '<span class="heart'+(favs[k]?' fav':'')+'" data-fav="'+k+'">'+(favs[k]?'♥':'♡')+'</span>'+
+      '<span class="info"><span><span class="nm">'+d.name+'</span><br><span class="lc">📍 '+d.loc.split('·')[0].trim()+'</span></span><span class="rate">'+d.badge+'</span></span>';
+    b.addEventListener('click',function(e){
+      if(e.target.dataset&&e.target.dataset.fav){toggleFav(k,e.target);return;}
+      openDetail(k);
     });
-    card.addEventListener('mouseleave',function(){card.style.transform='';card.style.borderColor='';});
+    cardsRow.appendChild(b);
   });
+  if(!cardsRow.children.length)cardsRow.innerHTML='<p style="color:var(--muted);font-weight:600;padding:8px 4px">No destinations in this filter yet — try another tab.</p>';
 }
+function toggleFav(k,el){
+  favs[k]=!favs[k];if(!favs[k])delete favs[k];saveFavs();
+  document.querySelectorAll('[data-fav="'+k+'"]').forEach(function(h){h.classList.toggle('fav',!!favs[k]);h.textContent=favs[k]?'♥':'♡';});
+  if(currentDetail===k)syncDetailFav();
+}
+document.querySelectorAll('#tabs .tab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('#tabs .tab').forEach(function(x){x.classList.remove('active')});
+    t.classList.add('active');renderCards(t.dataset.filter);
+  });
+});
+renderCards('all');
+
+/* ---------- top destinations ---------- */
+var topRow=document.getElementById('topRow');
+['uk','canada','cyprus','australia'].forEach(function(k){
+  var d=DEST[k],b=document.createElement('button');b.className='tmini';
+  b.innerHTML='<img src="'+d.img+'" alt=""><span><span class="nm">'+d.name+'</span><br><span class="lc">'+d.loc+'</span></span>';
+  b.addEventListener('click',function(){openDetail(k)});
+  topRow.appendChild(b);
+});
+
+/* ---------- detail view ---------- */
+var detail=document.getElementById('detail'),currentDetail=null,crops=['center','top','bottom'];
+function syncDetailFav(){
+  var f=document.getElementById('dFav'),on=!!favs[currentDetail];
+  f.classList.toggle('fav',on);f.textContent=on?'♥':'♡';
+}
+function openDetail(k){
+  currentDetail=k;var d=DEST[k],img=document.getElementById('dImg');
+  img.src=d.img;img.alt=d.name;img.style.objectPosition='center';
+  document.getElementById('dName').textContent=d.flag+' '+d.name;
+  document.getElementById('dLoc').textContent='📍 '+d.loc;
+  document.getElementById('dIntakes').textContent=d.intakes;
+  document.getElementById('dWork').textContent=d.work;
+  document.getElementById('dIelts').textContent=d.ielts;
+  document.getElementById('dDesc').textContent=d.desc;
+  document.getElementById('dPoints').innerHTML=d.points.map(function(p){return '<li>'+p+'</li>'}).join('');
+  document.getElementById('dCtaText').textContent='Ask about '+d.name;
+  document.getElementById('dGo').href='https://wa.me/923273280000?text='+encodeURIComponent('Assalam-o-Alaikum, I want information about studying in '+d.name+'.');
+  var th=document.getElementById('dThumbs');th.innerHTML='';
+  crops.forEach(function(pos,i){
+    var tb=document.createElement('button');if(i===0)tb.className='sel';
+    tb.innerHTML='<img src="'+d.img+'" alt="" style="object-position:'+pos+'">';
+    tb.addEventListener('click',function(){
+      th.querySelectorAll('button').forEach(function(x){x.classList.remove('sel')});tb.classList.add('sel');
+      img.style.opacity=.35;
+      setTimeout(function(){img.style.objectPosition=pos;img.style.opacity=1;},200);
+    });
+    th.appendChild(tb);
+  });
+  syncDetailFav();
+  detail.classList.add('open');detail.setAttribute('aria-hidden','false');
+  detail.scrollTop=0;document.body.style.overflow='hidden';
+  history.pushState({detail:k},'');
+}
+function closeDetail(){
+  detail.classList.remove('open');detail.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';currentDetail=null;
+}
+document.getElementById('dBack').addEventListener('click',function(){if(history.state&&history.state.detail)history.back();else closeDetail();});
+document.getElementById('dFav').addEventListener('click',function(){if(currentDetail)toggleFav(currentDetail);});
+window.addEventListener('popstate',function(){if(detail.classList.contains('open'))closeDetail();});
+
+/* ---------- bottom nav active state ---------- */
+var navLinks=document.querySelectorAll('#bottomNav a');
+navLinks.forEach(function(a){a.addEventListener('click',function(){
+  navLinks.forEach(function(x){x.classList.remove('active')});a.classList.add('active');
+})});
+var secObs=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){
+    navLinks.forEach(function(x){x.classList.toggle('active',x.dataset.nav===e.target.id)});
+  }
+})},{rootMargin:'-40% 0px -50% 0px'});
+['home','discover','quiz','contact'].forEach(function(id){var el=document.getElementById(id);if(el)secObs.observe(el)});
 
 /* ---------- quiz ---------- */
 var answers={},step=0,stepsEls=document.querySelectorAll('.qstep'),qFill=document.getElementById('qFill'),qResult=document.getElementById('qResult');
-function setStep(n){
-  step=n;
-  stepsEls.forEach(function(s){s.classList.toggle('on',+s.dataset.step===n)});
-  qFill.style.width=(n/4*100)+'%';
-}
+function setStep(n){step=n;stepsEls.forEach(function(s){s.classList.toggle('on',+s.dataset.step===n)});qFill.style.width=(n/4*100)+'%';}
 document.querySelectorAll('.qopt').forEach(function(btn){
   btn.addEventListener('click',function(){
     answers[btn.dataset.q]=btn.dataset.v;
-    if(step<3){setStep(step+1);}
-    else{
-      stepsEls.forEach(function(s){s.classList.remove('on')});
-      qFill.style.width='100%';
-      showResult();
-    }
+    if(step<3)setStep(step+1);
+    else{stepsEls.forEach(function(s){s.classList.remove('on')});qFill.style.width='100%';showResult();}
   });
 });
-document.getElementById('qrRestart').addEventListener('click',function(){
-  answers={};qResult.classList.remove('on');setStep(0);
-});
+document.getElementById('qrRestart').addEventListener('click',function(){answers={};qResult.classList.remove('on');setStep(0);});
 function recommend(a){
   if(a.priority==='Lowest cost'||a.budget==='Under 15 lakh')
-    return {t:'Cyprus 🇨🇾 + China 🇨🇳',x:'On your budget, Cyprus gives you a European degree with a smooth visa process, and China is unbeatable value for MBBS and engineering — both with scholarship routes we can apply for with your admission.'};
-  if(a.priority==='Settle abroad after studies')
-    return {t:'Canada 🇨🇦',x:'Canada is the strongest pick for your goal — post-graduation work permits and real pathways to permanent residence. Australia is a close second, and we can compare both for your profile.'};
+    return {t:'Cyprus 🇨🇾 + China 🇨🇳',x:'On your budget, Cyprus gives you a European degree with a smooth visa process, and China is unbeatable value for MBBS and engineering — both with scholarship routes we can apply for alongside your admission.'};
+  if(a.priority==='Settle abroad')
+    return {t:'Canada 🇨🇦',x:'Canada is the strongest pick for your goal — a post-graduation work permit and real pathways to permanent residence. Australia is a close second; we can compare both for your profile, free.'};
   if(a.priority==='Top ranked university'||a.budget==='50 lakh plus')
-    return {t:'United Kingdom 🇬🇧 / USA 🇺🇸',x:'With your budget and ambition, the UK and USA give you the world\u2019s top-ranked universities. The UK adds a post-study work route; the USA adds unmatched research and campus choice.'};
+    return {t:'United Kingdom 🇬🇧 / USA 🇺🇸',x:'With your budget and ambition, the UK and USA put the world\u2019s top-ranked universities on the table. The UK adds a post-study work route; the USA adds unmatched research and campus choice.'};
   if(a.eng==='Prefer without IELTS')
-    return {t:'Cyprus 🇨🇾 / United Kingdom 🇬🇧',x:'Several universities in Cyprus and selected UK institutions accept alternatives to IELTS depending on your profile. Bring your documents in and we\u2019ll confirm exactly which routes you qualify for — free.'};
-  if(a.priority==='Fast and smooth visa')
-    return {t:'Cyprus 🇨🇾',x:'Cyprus has one of the smoothest student visa processes on our list, plus affordable European degrees. If speed matters most, this is where we\u2019d start — with the UK as your backup plan.'};
-  return {t:'United Kingdom 🇬🇧',x:'The UK fits your profile well — recognised universities, multiple intakes and a post-study work route. Come in for a free assessment and we\u2019ll shortlist universities matched to your grades and budget.'};
+    return {t:'Cyprus 🇨🇾 / South Korea 🇰🇷',x:'Both offer flexible English routes depending on the university, plus affordable fees. Bring your documents to either campus and we\u2019ll confirm exactly which routes you qualify for — free.'};
+  if(a.priority==='Fast smooth visa')
+    return {t:'Cyprus 🇨🇾',x:'Cyprus has one of the smoothest student visa processes on our list, plus affordable European degrees. If speed matters most, start there — with the UK as your backup plan.'};
+  return {t:'United Kingdom 🇬🇧',x:'The UK fits your profile well — recognised universities, three intakes a year and a post-study work route. Visit a campus for a free assessment and a shortlist matched to your grades and budget.'};
 }
 function showResult(){
   var r=recommend(answers);
   document.getElementById('qrTitle').textContent='Your match: '+r.t;
   document.getElementById('qrText').textContent=r.x;
-  var msg='Assalam-o-Alaikum, I took the eligibility check on the Innova website.\nQualification: '+(answers.qual||'-')+'\nEnglish: '+(answers.eng||'-')+'\nBudget: '+(answers.budget||'-')+'\nPriority: '+(answers.priority||'-')+'\nRecommended: '+r.t+'\nI want a free consultation.';
+  var msg='Assalam-o-Alaikum, I took the destination finder on the Innova website.\nQualification: '+(answers.qual||'-')+'\nEnglish: '+(answers.eng||'-')+'\nBudget: '+(answers.budget||'-')+'\nPriority: '+(answers.priority||'-')+'\nRecommended: '+r.t+'\nI want a free consultation.';
   document.getElementById('qrWa').href='https://wa.me/923273280000?text='+encodeURIComponent(msg);
   qResult.classList.add('on');
-  qResult.scrollIntoView({behavior:'smooth',block:'center'});
 }
 
-/* ---------- faq accordion ---------- */
-document.querySelectorAll('.faq-item').forEach(function(item){
-  var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
-  q.addEventListener('click',function(){
-    var open=item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0px';});
-    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
-  });
-});
-
-/* ---------- reveal on scroll ---------- */
-var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}})},{threshold:.1});
+/* ---------- reveal ---------- */
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}})},{threshold:.08});
 document.querySelectorAll('.reveal').forEach(function(el){rio.observe(el)});
 </script>
 </body>
